@@ -1,0 +1,2 @@
+# The-10.0-Exception-Overwhelming-Cloud-Infrastructure-Defense-Systems
+Analysis of a CVSS 10.0 vulnerability within a Tier-1 Cloud Provider. The research exposed a critical logic bypass in authentication layers, effectively neutralizing internal security monitoring and response protocols. This finding led to a full-scale architectural remediation and a complete overhaul of the provider's managed security operations.
